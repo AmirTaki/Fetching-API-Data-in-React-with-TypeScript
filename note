@@ -1,0 +1,24 @@
+todays topic :
+
+
+feching api data in react type script:
+
+*how to fetch the api data in react typescript
+*how to display  the fetched data to the user
+*how many  defferent ways are there to fetch api data in reactjs
+
+1- fetch api
+2- axios 
+3- XMLHttprequst (XHR)
+4- React's useEffect with Fetch,
+5- React query,
+6- Redux witch Redux thunk or Redux Sage, 
+7- Redux ,
+8-Graph QL
+
+
+>will use vsCode as our IDE.
+>will  use styled commponent to style our fetched Data (nothing major)
+
+------------------------------
+npm install --save fetch-api
