@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { apiLink } from "../api_links";
 import type { apiAlbum } from "../assets/types/type";
+import axios from "axios";
 
 const Albums = () => {
     const [apiData, setApiData] =  useState<Array<apiAlbum>>([])
@@ -11,6 +12,7 @@ const Albums = () => {
         try{
             const response = await fetch(apiLink)
             const data:Array<apiAlbum> = await response.json()
+            if(!response.ok) {throw new Error('warning non connect')}
             setApiData(data)
 
        
@@ -23,8 +25,22 @@ const Albums = () => {
     }
 
 
+    //* fetching the api data using the AXIOS
+    const AxiosDataApi = () => {
+        axios.get(apiLink)
+            .then((response) => {
+                const data = response.data
+                setApiData(data)
+            })
+            .catch((error) => {
+                setError(`Something Went Wrong Please Try Again ${error}`)
+            })
+    }
+
+
     useEffect(() => {
-        fetchDataApi()
+        // fetchDataApi()
+        AxiosDataApi()
     }, [])
    
 

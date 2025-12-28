@@ -22,3 +22,6 @@ feching api data in react type script:
 
 ------------------------------
 npm install --save fetch-api
+
+-------------------------
+npm install axios
