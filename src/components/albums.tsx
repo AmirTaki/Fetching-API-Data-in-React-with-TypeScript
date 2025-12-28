@@ -38,9 +38,28 @@ const Albums = () => {
     }
 
 
+    // * fetching the api data using the PROMISES
+
+    const PromisDataApi = () => {
+        fetch(apiLink)
+            .then((response) => {
+                if(!response.ok){
+                    throw new Error('No Response From the server')
+                }
+                return response.json()
+            })
+            .then((fetchData) => {
+                setApiData(fetchData)
+            })
+            .catch((error) =>{
+                setError(`No Error Found ${error}`)
+            })
+    }
+
     useEffect(() => {
         // fetchDataApi()
-        AxiosDataApi()
+        // AxiosDataApi()
+        PromisDataApi()
     }, [])
    
 
