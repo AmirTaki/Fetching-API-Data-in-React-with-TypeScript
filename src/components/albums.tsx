@@ -94,7 +94,8 @@ const Albums = () => {
 export default Albums;
 
 // https://www.youtube.com/watch?v=7j-BxqUhsR4&t=2063s  12:40
-// 
+// https://www.youtube.com/watch?v=00lxm_doFYw
+
 /*
 روش دوم استفاده از fetch api
 const fetchDataApi = async() => {
